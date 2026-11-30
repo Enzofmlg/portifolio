@@ -154,6 +154,9 @@ The fix must be applied to every output of `groupname`, including the listing ro
 - Additional outputs: `src/admin/cross_sell_groups.php:212`, `218` and `225`
 - Insufficient protection: `src/inc/db_functions.inc.php:23–33`
 
+![Screenshot of the Modified Shop admin panel on the Cross-sell groups page. A JavaScript dialog titled "Information" shows the message "Attack XSS!", and the stored group name is rendered as large red HTML text reading "XSS-VALIDATION-TEST".](https://raw.githubusercontent.com/Enzofmlg/portifolio/main/assets/advisory_Stored%20Cross-Site%20Scripting.png)
+
+
 ## Credits
 
 - **Researcher:** 11Lnz – Enzo Lenzi
