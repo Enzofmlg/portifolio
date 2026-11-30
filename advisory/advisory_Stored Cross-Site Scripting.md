@@ -157,4 +157,4 @@ The fix must be applied to every output of `groupname`, including the listing ro
 ## Credits
 
 - **Researcher:** 11Lnz – Enzo Lenzi
-- **Group:** Red Scan Academy
+
