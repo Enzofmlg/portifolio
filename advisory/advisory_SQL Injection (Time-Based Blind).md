@@ -162,4 +162,4 @@ The observed behavior confirms a Time-Based Blind SQL Injection vulnerability in
 ## 11. Credits
 
 - **Researcher:** 11Lnz – Enzo Lenzi
-- **Group:** Red Scan Academy
+
