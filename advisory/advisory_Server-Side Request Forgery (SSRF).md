@@ -138,5 +138,14 @@ The connector activation flow of DB-GPT 0.8.3 uses an unauthenticated, user-supp
 
 The observed behavior confirms a Server-Side Request Forgery vulnerability (CWE-918) in the Connector Serve API of DB-GPT 0.8.3.
 
+## Disclosure
+Vendor has no private reporting channel (GitHub Private Vulnerability Reporting is disabled and there is no SECURITY.md or security contact). The maintainers were contacted via a public GitHub issue requesting a private channel, without disclosing technical details:
+
+- Vendor contact: https://github.com/eosphoros-ai/DB-GPT/issues/3555
+- Date: 2026-12-28
+- Status: Awaiting response
+
+CVE assignment and disclosure coordination are being handled through VulDB.
+
 ## 11. Credits
 Researcher: 11Lnz – Enzo Lenzi
