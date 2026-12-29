@@ -53,7 +53,28 @@ root@11lnz:~# _
 
 <br>
 
-<!-- EDIT: adicione/remova ferramentas -->
+<img width="100%" src="https://capsule-render.vercel.app/api?type=rect&color=0:1a0509,50:ff0033,100:1a0509&height=2&section=header">
+
+<h3 align="center"><code>[ 02 // RED TEAM &amp; PENTEST ]</code></h3>
+
+<!-- EDIT: deixe apenas o que voce realmente pratica -->
+```console
+root@11lnz:~# cat ~/red-team-ops/README.md
+> Adversary emulation mapped to MITRE ATT&CK.
+> Initial access, lateral movement, privilege escalation, C2.
+> Test detection and response, not just the perimeter.
+
+root@11lnz:~# cat ~/pentest/README.md
+> Web, API, network, Active Directory and cloud.
+> Recon > Enumerate > Exploit > Post-exploit > Report.
+> Every finding ships with evidence, impact and a fix.
+
+root@11lnz:~# cat ~/pentest/rules.txt
+> Authorized scope only. Written permission first.
+
+root@11lnz:~# _
+```
+
 <div align="center">
 
 <img src="https://img.shields.io/badge/Burp_Suite-1a0509?style=for-the-badge&logo=burpsuite&logoColor=ff0033">
@@ -65,6 +86,33 @@ root@11lnz:~# _
 <img src="https://img.shields.io/badge/BloodHound-1a0509?style=for-the-badge&logoColor=ff0033">
 <img src="https://img.shields.io/badge/Impacket-1a0509?style=for-the-badge&logoColor=ff0033">
 <img src="https://img.shields.io/badge/Ghidra-1a0509?style=for-the-badge&logoColor=ff0033">
+
+</div>
+
+<br>
+
+<img width="100%" src="https://capsule-render.vercel.app/api?type=rect&color=0:1a0509,50:ff0033,100:1a0509&height=2&section=header">
+
+<h3 align="center"><code>[ 03 // DEVSECOPS &amp; AI SECURITY ]</code></h3>
+
+<!-- EDIT: ajuste o texto e as ferramentas conforme o que voce realmente usa -->
+```console
+root@11lnz:~# cat ~/devsecops/README.md
+> Shift left: security in every stage of the CI/CD pipeline.
+> SAST, DAST, SCA and secret scanning.
+> Harden containers, Kubernetes, IaC and cloud IAM.
+
+root@11lnz:~# cat ~/ai-security/README.md
+> LLM red teaming: prompt injection, jailbreaks, data leakage.
+> Agent and tool abuse, model supply chain, adversarial ML.
+> Guided by OWASP Top 10 for LLM Applications and MITRE ATLAS.
+> Attack it before someone else does.
+
+root@11lnz:~# _
+```
+
+<div align="center">
+
 <img src="https://img.shields.io/badge/Python-1a0509?style=for-the-badge&logo=python&logoColor=ff0033">
 <img src="https://img.shields.io/badge/Bash-1a0509?style=for-the-badge&logo=gnubash&logoColor=ff0033">
 <img src="https://img.shields.io/badge/Linux-1a0509?style=for-the-badge&logo=linux&logoColor=ff0033">
@@ -77,26 +125,9 @@ root@11lnz:~# _
 
 <br>
 
-<h3 align="center"><code>[ 02 // DEVOPS &amp; AI SECURITY ]</code></h3>
-
-<!-- EDIT: ajuste o texto e as ferramentas conforme o que voce realmente usa -->
-```console
-root@11lnz:~# cat ~/devsecops/README.md
-> CI/CD, containers, IaC and cloud: build it, break it, harden it.
-
-root@11lnz:~# cat ~/ai-security/README.md
-> LLM red teaming: prompt injection, jailbreaks, data leakage.
-> Agent and tool abuse, model supply chain, adversarial ML.
-> Attack it before someone else does.
-
-root@11lnz:~# _
-```
-
-<br>
-
 <img width="100%" src="https://capsule-render.vercel.app/api?type=rect&color=0:1a0509,50:ff0033,100:1a0509&height=2&section=header">
 
-<h3 align="center"><code>[ 03 // CONTACT ]</code></h3>
+<h3 align="center"><code>[ 04 // CONTACT ]</code></h3>
 
 <div align="center">
 
