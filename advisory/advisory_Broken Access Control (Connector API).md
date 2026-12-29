@@ -153,5 +153,14 @@ The Connector Management API of DB-GPT 0.8.3 is exposed without authentication a
 
 The observed behavior confirms a Broken Access Control vulnerability (CWE-862 / CWE-306) in the Connector Serve API of DB-GPT 0.8.3.
 
+## Disclosure
+Vendor has no private reporting channel (GitHub Private Vulnerability Reporting is disabled and there is no SECURITY.md or security contact). The maintainers were contacted via a public GitHub issue requesting a private channel, without disclosing technical details:
+
+- Vendor contact: https://github.com/eosphoros-ai/DB-GPT/issues/3555
+- Date: 2026-12-28
+- Status: Awaiting response
+
+CVE assignment and disclosure coordination are being handled through VulDB.
+
 ## 11. Credits
 Researcher: 11Lnz – Enzo Lenzi
