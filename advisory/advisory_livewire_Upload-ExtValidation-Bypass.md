@@ -98,4 +98,6 @@ patched RCE pattern with low attacker requirements (control of a multipart filen
 - Distinct from **CVE-2025-54068** (hydration-based RCE) — that vector is not used here.
 
 ## Credits
-Independent security research (responsible disclosure).
+
+- **Researcher:** 11Lnz – Enzo Lenzi
+
