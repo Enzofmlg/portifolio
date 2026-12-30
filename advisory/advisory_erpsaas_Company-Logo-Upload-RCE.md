@@ -69,9 +69,11 @@ executes the PHP. (This case matches CVE-2024-47823's described scenario.)
 widely-recommended rule denying PHP under `/storage`
 (`location ~* ^/storage/.*\.php { deny all; }`, per Livewire GHSA-29cq-5w36-x7w3),
 RCE is still achieved by chaining:
-- a crafted client filename that bypasses Livewire's post-fix extension validation
-  because the **validated** raw temp extension differs from the name returned by
-  `getClientOriginalName()` (reported separately to Livewire — see Related);
+- a crafted client filename that abuses Livewire's `TemporaryUploadedFile` name
+  encoding (a nested `-meta<base64>` segment) so that `getClientOriginalName()`
+  decodes to arbitrary bytes `poc\xff\n.php`; ERPSaaS's only upload guard — the
+  content MIME check — still passes the polyglot (Livewire itself applies no
+  PHP/extension blocklist, so nothing there blocks the upload);
 - the decoded stored name `poc\xff\n.php`, where the invalid UTF-8 byte `\xff` makes
   Flysystem's `WhitespacePathNormalizer` control-char check fail open
   (**CVE-2026-102601**), so the embedded `\n` is not rejected and the file is written;
@@ -125,11 +127,17 @@ Requesting the stored file returned the executed marker, proving code execution.
   ERPSaaS, running a patched Livewire, is still exploitable because the application
   opts into the unsafe `getClientOriginalName()` storage path; this advisory is the
   application-level instance.
-- The post-fix Livewire validation bypass used in attack path (b) is reported
-  separately to the Livewire project as an incomplete-fix of CVE-2024-47823.
+- Livewire's `getClientOriginalName()` (v3.6.4) decodes an attacker-controlled
+  `-meta<base64>` segment with no sanitization, so it can return arbitrary bytes
+  (control characters, invalid UTF-8); this is what delivers `\xff\n` into the stored
+  name. Livewire applies no PHP/extension blocklist by default (upload rules default
+  to `required|file|max`), so nothing in Livewire blocks the upload; a plain
+  `1_poc.php` is only stopped by the nginx `/storage` deny rule. This name-decoding
+  behavior is at most a Livewire hardening item, not a separate vulnerability.
 - Flysystem control-char normalizer bypass used in path (b) is the published
   **CVE-2026-102601**. The nginx newline/regex evasion is generic PCRE behavior.
 
 ## Credits
 
 - **Researcher:** 11Lnz – Enzo Lenzi
+
