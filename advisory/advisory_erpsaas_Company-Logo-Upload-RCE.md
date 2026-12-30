@@ -131,4 +131,5 @@ Requesting the stored file returned the executed marker, proving code execution.
   **CVE-2026-102601**. The nginx newline/regex evasion is generic PCRE behavior.
 
 ## Credits
-Independent security research (responsible disclosure).
+
+- **Researcher:** 11Lnz – Enzo Lenzi
